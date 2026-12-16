@@ -7,6 +7,10 @@ title: Mệnh lệnh cho AI
 
 **Mệnh lệnh** là các chỉ dẫn bạn giao cho AI, giống như dặn dò một nhân viên mới: xưng hô thế nào, trả lời ngắn hay dài, khi nào chuyển cho nhân viên, giao hàng mất mấy ngày…
 
+Xem nhanh cách làm trong 1 phút:
+
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/XOtAI78ZHGY" title="Cách ra lệnh cho AI trả lời đúng ý shop trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+
 Mở Chat Agent → **Ra lệnh cho AI** → tab **Mệnh lệnh**.
 
 ![Màn hình Mệnh lệnh](./img/menh-lenh-1-tong-quan.jpg)
