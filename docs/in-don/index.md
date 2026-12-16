@@ -18,7 +18,7 @@ Trong mục này:
 - [Nhãn sản phẩm](./nhan-san-pham.md) — tải nhãn SVG cho từng biến thể, kèm ngày sản xuất, in kèm tem.
 
 :::info Hãng nào in được qua Diro?
-Chỉ đơn **đã gửi sang ĐVVC** của Viettel Post, SPX Express hoặc J&T Express mới in được tem.
+Chỉ đơn **đã gửi sang ĐVVC** của Viettel Post, SPX Express, J&T Express, GHN hoặc GHTK mới in được tem.
 Đơn chưa gửi, hoặc gửi qua hãng khác (GHN, GHTK…), sẽ hiện là **Không thể in** — bạn in tem
 trên app của hãng đó.
 :::

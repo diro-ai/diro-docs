@@ -5,9 +5,13 @@ title: In tem vận đơn
 
 # In tem vận đơn
 
-Sau khi gửi đơn sang đơn vị vận chuyển (Viettel Post, SPX Express, J&T Express), bạn in tem dán
-lên gói hàng ngay trên Diro. Diro gom các tem thành **một file PDF khổ A7**, mỗi trang một tem,
+Sau khi gửi đơn sang đơn vị vận chuyển (Viettel Post, SPX Express, J&T Express, GHN, GHTK),
+bạn in tem dán lên gói hàng ngay trên Diro. Diro gom các tem thành **một file PDF khổ A7**, mỗi trang một tem,
 để bạn in bằng máy in tem nhiệt.
+
+Xem nhanh cách làm trong 1 phút:
+
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/kfg_RUoVqcY" title="Cách in tem vận đơn trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
 
 ## Bước 1: Chọn đơn cần in
 
@@ -32,8 +36,10 @@ in là *Chưa in*, bạn không phải dò từng dòng.
 1. **Ba ô đếm**: **Chưa in**, **Đã in** và **Không thể in**. Đơn *Không thể in* (chưa gửi sang
    ĐVVC, hoặc hãng chưa hỗ trợ in qua Diro) sẽ tự bị bỏ qua, không làm hỏng cả lô.
 2. **In đơn hàng theo thứ tự**:
-   - **Sản phẩm** (mặc định): Diro xếp đơn ít món lên trước, gom các đơn cùng sản phẩm, cùng
-     biến thể (size/màu) đứng liền nhau — soạn hàng theo xấp tem sẽ nhanh và ít nhầm.
+   - **Sản phẩm** (mặc định): gom đơn theo từng sản phẩm, in hết đơn của sản phẩm A rồi mới sang
+     sản phẩm B. Hợp khi chia mỗi người đóng một sản phẩm.
+   - **Số món**: in hết đơn 1 món trước, rồi tới đơn 2 món, 3 món… Trong mỗi nhóm vẫn gom theo
+     sản phẩm. Hợp khi soạn liền một loạt đơn 1 món cho nhanh.
    - **Thời gian tạo đơn**: đơn tạo trước in trước.
 3. **Hiển thị danh mục sản phẩm theo**: **Gạch đầu dòng** (`- Nón bucket kaki, SL: 1`) hoặc
    **Số thứ tự** (`1. Nón bucket kaki`). Gạch đầu dòng là mặc định vì số thứ tự dễ bị đọc nhầm
@@ -77,7 +83,7 @@ Mở file và in bằng máy in tem, khổ giấy **A7 75×100mm** (hoặc 74×8
 
 Khi tạo file xong, Diro:
 
-- chuyển các đơn vừa in sang trạng thái in **Đã in**;
+- chuyển các đơn vừa in sang trạng thái in **Đã in** (hoặc **Chờ in** nếu bạn bật in qua Diro Printer);
 - tự bỏ tick các đơn vừa in và đóng hộp thoại.
 
 :::warning Đóng hộp mà không in
@@ -95,7 +101,9 @@ chỉ tick khi thật sự cần (tem cũ bị rách, in lỗi…). Ô này **kh
 
 ## Trạng thái in của đơn
 
-- **Chưa in**: đơn vừa được gửi sang Viettel Post / SPX / J&T thành công.
+- **Chưa in**: đơn vừa được gửi sang Viettel Post / SPX / J&T / GHN / GHTK thành công.
+- **Chờ in**: chỉ có khi bạn bật **In đơn (file PDF) thông qua Diro Printer**. Đơn đã xuất PDF nhưng
+  chưa in ra giấy; in xong bằng [Diro Printer](../tien-ich/diro-printer.md) thì tự chuyển sang *Đã in*.
 - **Đã in**: đã xuất PDF qua Diro. Đơn chuyển sang *Đang vận chuyển* (hoặc xa hơn) cũng tự được
   coi là **Đã in**, vì nhiều shop in tem trên app của hãng.
 - Để trống (không áp dụng): đơn chưa gửi sang ĐVVC, hoặc gửi qua hãng Diro chưa in được.
