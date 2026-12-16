@@ -14,7 +14,7 @@ Bạn vào mục này bằng nút **Đơn hàng** trên thanh trên cùng, rồi
 - [Danh sách đơn hàng](./danh-sach-don.md) — các tab trạng thái, ý nghĩa từng cột, màu sắc, bộ lọc, thanh tổng tiền cuối bảng.
 - [Tạo đơn thủ công](./tao-don.md) — tự lên đơn cho khách gọi điện, nhắn Zalo…
 - [Xem và sửa đơn](./chi-tiet-sua-don.md) — mở chi tiết một đơn, sửa thông tin, tạm khoá đơn, xem lịch sử.
-- [Thao tác với nhiều đơn](./thao-tac-hang-loat.md) — Huỷ, Xoá, In đơn, Gửi sang ĐVVC, Chọn nhanh, Thao tác, Khoá SP.
+- [Thao tác với nhiều đơn](./thao-tac-hang-loat.md) — Huỷ, Xoá, In đơn, Gửi ĐVVC, Chọn nhanh, Thao tác, Khoá SP.
 - [AI duyệt đơn](./duyet-don-ai.md) — để AI kiểm tra lại đơn Chat Agent đã tạo trước khi gửi hàng.
 - [Tổng quan](./tong-quan.md) — biểu đồ số đơn theo ngày và tỉ lệ giao thành công.
 - [Đối soát](./doi-soat.md) — chốt tiền hàng, phí ship, lãi cho các đơn đã giao / đã hoàn.

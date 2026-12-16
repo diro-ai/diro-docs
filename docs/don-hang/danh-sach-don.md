@@ -18,7 +18,7 @@ Trang **Đơn hàng** liệt kê toàn bộ đơn của trang: đơn Chat Agent 
 5. **Lọc SP** — chỉ hiện đơn có (hoặc không có) sản phẩm bạn chọn.
 6. **Tất cả kho** — lọc theo kho xử lý. Nút này chỉ hiện khi bạn đã tạo ít nhất một kho hàng.
 
-Các nút **Huỷ, Xoá, Gửi sang ĐVVC, In đơn, Chọn nhanh, Thao tác, Khoá SP** ở bên trái dùng cho nhiều đơn cùng lúc — xem [Thao tác với nhiều đơn](./thao-tac-hang-loat.md).
+Các nút **Huỷ, Xoá, Gửi ĐVVC, In đơn, Chọn nhanh, Thao tác, Khoá SP** ở bên trái dùng cho nhiều đơn cùng lúc — xem [Thao tác với nhiều đơn](./thao-tac-hang-loat.md).
 
 Ở cuối thanh còn nút **Xem** (con mắt) để ẩn/hiện cột — xem [Ẩn, hiện cột](#an-hien-cot) bên dưới.
 

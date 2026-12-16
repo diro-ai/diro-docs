@@ -62,7 +62,7 @@ chat). Khác với ghi chú mặc định:
 Đừng nhầm với **Ghi chú nội bộ** bên cạnh: ghi chú nội bộ chỉ để nhân viên shop đọc, **không**
 in lên tem và không gửi cho hãng. Trên danh sách đơn, ghi chú in nằm ở cột **Ghi chú in**.
 
-Vì ghi chú in đi theo vận đơn, hãy điền nó **trước khi bấm Gửi sang ĐVVC**.
+Vì ghi chú in đi theo vận đơn, hãy điền nó **trước khi bấm Gửi ĐVVC**.
 
 ## Tên sản phẩm khi in đơn
 

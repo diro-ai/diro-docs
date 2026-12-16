@@ -9,7 +9,7 @@ title: Tạo Chat Agent và bật AI
 
 Xem nhanh cách làm trong 1 phút:
 
-<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/e67-uUZnQ5U" title="Cách kích hoạt AI trả lời khách trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/p--EtSumjg4" title="Cách kích hoạt AI trả lời khách trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
 
 ## Bước 1: Tạo Chat Agent
 

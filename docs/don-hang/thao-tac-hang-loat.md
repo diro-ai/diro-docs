@@ -17,7 +17,7 @@ Khi đã chọn ít nhất một đơn, các nút sau sáng lên:
 
 2. **Huỷ** — huỷ các đơn đã chọn. Diro hỏi **Xác nhận huỷ đơn hàng** trước khi làm. Đơn huỷ chuyển sang tab **Đã hủy**.
 3. **Xoá** — xoá các đơn đã chọn, có hỏi xác nhận. Đơn xoá chuyển sang tab **Đã xóa**.
-4. **Gửi sang ĐVVC** — tạo vận đơn với hãng vận chuyển cho các đơn đã chọn. Đơn đang bị khoá sẽ tự bị bỏ ra khỏi lô. Chi tiết xem mục Vận chuyển.
+4. **Gửi ĐVVC** — tạo vận đơn với hãng vận chuyển cho các đơn đã chọn. Đơn đang bị khoá sẽ tự bị bỏ ra khỏi lô. Chi tiết xem mục Vận chuyển.
 5. **In đơn** — in tem vận đơn cho các đơn đã chọn. Chi tiết xem mục In đơn & nhãn.
 6. **Thao tác** — menu các thao tác khác (xem [bên dưới](#menu-thao-tac)).
 7. **Khoá SP** — khoá sản phẩm (không cần chọn đơn, xem [bên dưới](#khoa-sp)).

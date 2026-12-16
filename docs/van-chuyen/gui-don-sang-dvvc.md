@@ -9,19 +9,23 @@ Khi đơn đã chốt, bạn tạo vận đơn ngay trên danh sách đơn hàng
 nhiều đơn một lúc. Diro chuyển thông tin người nhận, tiền thu hộ (COD), khối lượng và ghi chú
 sang hãng, rồi lưu lại mã vận đơn.
 
+Xem nhanh cách làm trong 1 phút:
+
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/0s04GM4cEJU" title="Cách gửi đơn sang đơn vị vận chuyển trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+
 :::note Trước khi bắt đầu
 - Đã [kết nối ít nhất một tài khoản hãng](./ket-noi-don-vi-van-chuyen.md).
 - Đã có **kho hàng** (địa chỉ lấy hàng) trong **Thiết lập → Kho hàng**.
 :::
 
-## Bước 1: Chọn đơn và bấm Gửi sang ĐVVC
+## Bước 1: Chọn đơn và bấm Gửi ĐVVC
 
 Vào **Đơn hàng**.
 
-![Chọn đơn và bấm Gửi sang ĐVVC](./img/gui-don-1-chon-don.jpg)
+![Chọn đơn và bấm Gửi ĐVVC](./img/gui-don-1-chon-don.jpg)
 
 1. Tick ô vuông ở đầu các đơn muốn gửi.
-2. Bấm **Gửi sang ĐVVC** trên thanh công cụ.
+2. Bấm **Gửi ĐVVC** trên thanh công cụ.
 
 Khung **Gửi hàng sang đơn vị vận chuyển** mở ra, dòng đầu ghi rõ bạn chuẩn bị đẩy bao nhiêu đơn.
 
@@ -33,8 +37,10 @@ Khung **Gửi hàng sang đơn vị vận chuyển** mở ra, dòng đầu ghi r
 2. **Đơn vị vận chuyển**: chọn tài khoản hãng (hiện theo tên gợi nhớ). Nếu tài khoản có
    [hạn mức](./han-muc-van-chuyen.md), ô bên cạnh hiện số hạn mức còn trống.
 3. **Kích thước (cm x cm x cm)**: dài × rộng × cao của gói hàng. Mặc định 10 × 10 × 10.
-4. **Khối lượng tối đa**: tick rồi nhập số gam nếu muốn đặt trần khối lượng. Khi tổng khối
-   lượng sản phẩm vượt mức này, Diro gửi đúng mức trần sang hãng.
+4. **Khối lượng** (không bắt buộc): chọn một trong hai, bấm lại lần nữa để bỏ chọn.
+   - **Khối lượng tối đa**: nhập số gam để đặt trần. Khi tổng khối lượng sản phẩm vượt mức này,
+     Diro gửi đúng mức trần sang hãng.
+   - **Làm tròn khối lượng**: đặt "Đơn nặng đến … gam thì khai … gam".
 5. Bấm **Xác nhận** để tạo vận đơn.
 
 Sau khi chọn hãng, khung hiện thêm các tuỳ chọn riêng của hãng đó (xem bên dưới).
@@ -57,7 +63,7 @@ Khung có thể hiện cảnh báo màu vàng hoặc cam:
 
 ![Tuỳ chọn khi gửi đơn SPX](./img/gui-don-3-spx.jpg)
 
-1. **Dịch vụ vận chuyển**: Tiêu chuẩn hoặc Hoả tốc.
+1. **Dịch vụ vận chuyển** (bắt buộc): Tiêu chuẩn hoặc Hoả tốc.
 2. **Ca lấy hàng** (bắt buộc): ngày và khung giờ bưu tá tới lấy. Diro tự chọn ca sớm nhất.
 3. **Đồng kiểm**: cho khách kiểm hàng cùng bưu tá. Mặc định bật.
 4. **Giao 1 phần**: cho khách nhận một phần và hoàn phần còn lại. Mặc định bật. Diro tự tắt
@@ -111,6 +117,7 @@ Bấm **Xác nhận** xong, hộp **Kết quả vận đơn** hiện tiến đ�
 đóng, Diro sẽ hỏi lại vì các đơn còn lại có thể chưa được tạo.
 
 - Đơn **Thành công** chuyển sang trạng thái **Chờ lấy hàng** và có mã vận đơn.
+- Bấm **In đơn** ngay trong hộp này để in tem cho các đơn vừa tạo thành công.
 - Đơn **Thất bại** hiện lý do. Sửa xong bấm **Thử lại đơn lỗi**.
 - Đơn **Cần xác nhận** là khi khách đã yêu cầu huỷ đơn, hoặc khách còn đơn khác chưa hoàn tất
   (dễ là đơn trùng). Kiểm tra hội thoại rồi bấm **Xác nhận & vẫn đẩy** nếu chắc chắn muốn gửi.
@@ -130,7 +137,8 @@ hàng**. Các trường hợp bị chặn:
 
 - **Tiền thu hộ (COD)** = tổng tiền đơn (tiền hàng − giảm giá + phí ship). Muốn khách trả bao
   nhiêu thì sửa tổng tiền đơn trước khi gửi.
-- **Khối lượng** = tổng khối lượng các sản phẩm × số lượng (trừ khi bạn đặt Khối lượng tối đa).
+- **Khối lượng** = tổng khối lượng các sản phẩm × số lượng (trừ khi bạn chọn Khối lượng tối đa
+  hoặc Làm tròn khối lượng).
   Hãy khai khối lượng sản phẩm cho đúng để cước không bị lệch.
 - **Ghi chú in đơn** của đơn được gửi kèm làm ghi chú cho bưu tá.
 - Với SPX, đơn từ 3.000.000đ trở lên được tự động mua bảo hiểm hàng hoá.
