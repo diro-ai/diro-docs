@@ -5,7 +5,7 @@ title: Giới thiệu về Diro
 
 # Giới thiệu về Diro
 
-<iframe width="700" height="394" src="https://www.youtube.com/embed/gn0y5PKFc_o?si=ucut2QwxsKyBRSsF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<Video id="gn0y5PKFc_o" title="Hướng dẫn ra lệnh cho AI trực Fanpage" />
 
 ## Diro là gì?
 

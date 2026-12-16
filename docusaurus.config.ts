@@ -1,18 +1,13 @@
 import { themes as prismThemes } from 'prism-react-renderer';
+import { sidebarItemsGenerator } from './sidebarGroups';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-
-// Cặp version Diro (web + backend) mà nội dung docs đang khớp. Cập nhật khi viết lại
-// docs theo bản mới — xem trang "Phiên bản tài liệu".
-import docsVersion from './docs-version.json';
-
-const versionLabel = `Diro web ${docsVersion.web} · backend ${docsVersion.backend}`;
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Diro docs',
-  tagline: 'Diro documentation',
+  title: 'Hướng dẫn Diro',
+  tagline: 'Hướng dẫn sử dụng Diro cho chủ shop',
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
@@ -36,11 +31,12 @@ const config: Config = {
     locales: ['vi'],
   },
 
+  headTags: [
+    { tagName: 'link', attributes: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
+    { tagName: 'link', attributes: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' } },
+  ],
   stylesheets: [
-    {
-      href: 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap&subset=vietnamese',
-      rel: 'stylesheet',
-    },
+    'https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,500;0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600&display=swap',
   ],
 
   presets: [
@@ -49,7 +45,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/diro-ai/diro-docs/tree/main/',
+          sidebarItemsGenerator,
         },
         // Chưa dùng blog — bật lại khi có bài thật để đăng.
         blog: false,
@@ -61,6 +57,7 @@ const config: Config = {
   ],
 
   plugins: [
+    './plugins/search-index.js',
     [
       '@docusaurus/plugin-client-redirects',
       {
@@ -87,89 +84,13 @@ const config: Config = {
 
   themeConfig: {
     colorMode: {
-      defaultMode: 'dark',
-      disableSwitch: true,
+      defaultMode: 'light',
+      disableSwitch: false,
       respectPrefersColorScheme: false,
     },
     image: 'img/logo.svg',
-    navbar: {
-      title: 'Diro docs',
-      logo: {
-        alt: 'Diro Logo',
-        src: 'img/logo.svg',
-      },
-      items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Hướng dẫn',
-        },
-        {
-          type: 'html',
-          position: 'right',
-          value: `<a class="docs-version-badge" href="/docs/phien-ban-tai-lieu" title="Tài liệu khớp với phiên bản này">${versionLabel}</a>`,
-        },
-        {
-          href: 'https://diro.ai',
-          label: 'Đăng nhập',
-          position: 'right',
-        },
-      ],
-    },
-    footer: {
-      style: 'dark',
-      links: [
-        {
-          title: 'Docs',
-          items: [
-            {
-              label: 'Hướng dẫn',
-              to: '/docs/intro',
-            },
-            {
-              label: 'Cách tạo chatbot',
-              to: 'https://diro.ai/how-to-create-chatbot',
-            },
-            {
-              label: 'Điều khoản sử dụng',
-              to: 'https://diro.ai/terms-of-use',
-            },
-            {
-              label: 'Chính sách bảo mật',
-              to: 'https://diro.ai/privacy-policy',
-            },
-          ],
-        },
-        {
-          title: 'Cộng đồng',
-          items: [
-            {
-              label: 'Facebook',
-              href: 'https://www.facebook.com/diro.ai.chatbot',
-            },
-            {
-              label: 'GitHub',
-              href: 'https://github.com/diro-ai',
-            },
-          ],
-        },
-        {
-          title: 'Liên hệ',
-          items: [
-            {
-              label: 'Email',
-              href: 'mailto:cskh@diro.ai',
-            },
-            {
-              label: 'Zalo',
-              href: 'https://zalo.me/0333263400',
-            },
-          ],
-        },
-      ],
-      copyright: `Tài liệu khớp ${versionLabel} (cập nhật ${docsVersion.updated}).<br/>Copyright © ${new Date().getFullYear()} Diro, Inc. Built with Docusaurus.`,
-    },
+    // Nội dung thanh trên, chân trang nằm ở src/theme/Navbar và src/theme/Footer.
+    navbar: { items: [] },
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,

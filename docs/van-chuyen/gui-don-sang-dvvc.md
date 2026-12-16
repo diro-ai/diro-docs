@@ -9,9 +9,7 @@ Khi đơn đã chốt, bạn tạo vận đơn ngay trên danh sách đơn hàng
 nhiều đơn một lúc. Diro chuyển thông tin người nhận, tiền thu hộ (COD), khối lượng và ghi chú
 sang hãng, rồi lưu lại mã vận đơn.
 
-Xem nhanh cách làm trong 1 phút:
-
-<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/0s04GM4cEJU" title="Cách gửi đơn sang đơn vị vận chuyển trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+<Video id="0s04GM4cEJU" title="Cách gửi đơn sang đơn vị vận chuyển trên Diro" time="0:52" />
 
 :::note Trước khi bắt đầu
 - Đã [kết nối ít nhất một tài khoản hãng](./ket-noi-don-vi-van-chuyen.md).

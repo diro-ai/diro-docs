@@ -15,9 +15,7 @@ tài khoản Master rồi liên kết tài khoản Facebook vào đó trước (
 [Tài khoản Master và tài khoản liên kết](./tai-khoan-master.md)).
 :::
 
-Xem nhanh cách làm trong 1 phút:
-
-<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/RQ8sh_SXzrk" title="Cách phân quyền nhân viên trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+<Video id="RQ8sh_SXzrk" title="Cách phân quyền nhân viên trên Diro" time="0:50" />
 
 ## Hai loại tài khoản
 

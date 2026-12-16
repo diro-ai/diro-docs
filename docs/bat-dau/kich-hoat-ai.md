@@ -7,9 +7,7 @@ title: Tạo Chat Agent và bật AI
 
 **Chat Agent** là "nhân viên AI" của một trang: nó đọc sản phẩm và mệnh lệnh của bạn để trả lời khách, tư vấn và tự lên đơn. Mỗi trang có một Chat Agent riêng.
 
-Xem nhanh cách làm trong 1 phút:
-
-<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/p--EtSumjg4" title="Cách kích hoạt AI trả lời khách trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+<Video id="p--EtSumjg4" title="Cách kích hoạt AI trả lời khách trên Diro" time="0:52" />
 
 ## Bước 1: Tạo Chat Agent
 

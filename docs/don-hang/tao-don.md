@@ -7,9 +7,7 @@ title: Tạo đơn thủ công
 
 Chat Agent tự lên đơn khi khách chốt trong Messenger. Với khách gọi điện, nhắn Zalo hoặc mua trực tiếp, bạn tự tạo đơn bằng tay theo các bước dưới đây. Đơn tạo tay được tính là **Đã duyệt** ngay.
 
-Xem nhanh cách làm trong 1 phút:
-
-<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/cCtjo_K2KfE" title="Cách tạo đơn thủ công trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+<Video id="cCtjo_K2KfE" title="Cách tạo đơn thủ công trên Diro" time="0:54" />
 
 ## Bước 1: Mở form tạo đơn
 

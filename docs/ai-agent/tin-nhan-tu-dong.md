@@ -42,9 +42,7 @@ Mỗi sản phẩm chỉ có một câu chào. Tạo trùng, Diro sẽ báo lỗ
 
 ## Tạo tin kéo tương tác (dùng mẫu)
 
-Xem nhanh cách làm trong 1 phút:
-
-<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/pCZrZHMvR4w" title="Cách tạo tin nhắn kéo tương tác trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+<Video id="pCZrZHMvR4w" title="Cách tạo tin nhắn kéo tương tác trên Diro" time="0:49" />
 
 ![Tạo tin nhắn kéo tương tác](./img/tin-nhan-tu-dong-4-keo-tuong-tac.jpg)
 

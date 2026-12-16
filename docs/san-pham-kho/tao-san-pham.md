@@ -9,9 +9,7 @@ Mỗi món bạn bán cần có một sản phẩm trên Diro để AI biết gi
 Trang **Thêm sản phẩm** chia làm 2 khung: bên trái là ô nhập, bên phải là khung
 **AI HIỂU SẢN PHẨM NÀY THẾ NÀO** cho bạn xem trước AI sẽ đọc gì.
 
-Xem nhanh cách làm trong 1 phút:
-
-<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/8F2wV-n6oBE" title="Cách tạo sản phẩm trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+<Video id="8F2wV-n6oBE" title="Cách tạo sản phẩm trên Diro" time="1:02" />
 
 :::info Không có gì được lưu cho tới khi bạn bấm "Tạo sản phẩm"
 Bạn cứ thử gõ, thử "Điền tự động", thử chọn mẫu combo. Rời trang khi chưa bấm **Tạo sản phẩm**

@@ -6,7 +6,7 @@ sidebar_position: 99
 
 Diro có hai phần chạy riêng: **web** (giao diện tại diro.ai) và **backend** (máy chủ xử lý AI, đơn hàng, vận chuyển). Mỗi bản tài liệu ghi rõ nó được viết theo **cặp phiên bản web + backend** nào, để khi Diro nâng cấp ta biết ngay phần nào của tài liệu cần xem lại.
 
-Cặp phiên bản hiện tại hiện ở góc trên bên phải và ở cuối mỗi trang.
+Cặp phiên bản hiện tại là dòng đầu tiên trong bảng [Lịch sử](#lịch-sử) bên dưới.
 
 ## Cách xem phiên bản Diro đang chạy
 
