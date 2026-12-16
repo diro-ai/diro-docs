@@ -9,6 +9,10 @@ Mỗi món bạn bán cần có một sản phẩm trên Diro để AI biết gi
 Trang **Thêm sản phẩm** chia làm 2 khung: bên trái là ô nhập, bên phải là khung
 **AI HIỂU SẢN PHẨM NÀY THẾ NÀO** cho bạn xem trước AI sẽ đọc gì.
 
+Xem nhanh cách làm trong 1 phút:
+
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/8F2wV-n6oBE" title="Cách tạo sản phẩm trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+
 :::info Không có gì được lưu cho tới khi bạn bấm "Tạo sản phẩm"
 Bạn cứ thử gõ, thử "Điền tự động", thử chọn mẫu combo. Rời trang khi chưa bấm **Tạo sản phẩm**
 thì mọi thứ bị bỏ.
@@ -40,6 +44,11 @@ phí ship. Xem [Điền nhanh bằng AI](./dien-nhanh-bang-ai.md). Bạn vẫn k
    đơn vẫn khai đúng số gam ở trên. Tắt (mặc định) thì khối lượng nhân theo số lượng.
 5. **Giá bán 1 sản phẩm** (bắt buộc) — giá lẻ của 1 món. Giá mua nhiều, combo, phí ship làm
    ở bước sau, xem [Giá, combo và phí ship](./gia-combo-phi-ship.md).
+
+:::warning Phí ship mặc định là miễn phí
+Sản phẩm mới được để sẵn **Miễn phí giao hàng**, nên AI sẽ báo freeship cho khách. Nếu shop có
+thu phí ship, nhớ chỉnh lại trước khi tạo, xem [Phí ship](./gia-combo-phi-ship.md#phí-ship).
+:::
 
 ## Bước 3: Mô tả và hình ảnh
 
