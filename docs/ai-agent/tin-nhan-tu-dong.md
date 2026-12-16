@@ -42,13 +42,17 @@ Mỗi sản phẩm chỉ có một câu chào. Tạo trùng, Diro sẽ báo lỗ
 
 ## Tạo tin kéo tương tác (dùng mẫu)
 
+Xem nhanh cách làm trong 1 phút:
+
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/pCZrZHMvR4w" title="Cách tạo tin nhắn kéo tương tác trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+
 ![Tạo tin nhắn kéo tương tác](./img/tin-nhan-tu-dong-4-keo-tuong-tac.jpg)
 
 1. **Nội dung tin nhắn** — câu nhắn lại khách, có thể dùng `{ANH_CHI}`.
 2. **Thời gian** — chọn **Sau khi khách hàng im lặng** hoặc **Cố định**.
 3. Với **Sau khi khách hàng im lặng**: nhập số **phút** kể từ tin cuối của khách. Với **Cố định**: chọn các giờ gửi trong ngày (0h–23h, chọn ít nhất 2 giờ).
-4. **Thay đổi giá** — tick để kèm ưu đãi giá trong tin này (ví dụ giảm giá để níu khách). Sản phẩm dùng **Bảng giá mới** thì nhập **Ưu đãi bảng giá** dạng bảng: dòng cùng số lượng với **Bảng giá & combo** sẽ thay giá gốc, dòng mới được thêm vào. Có thêm ô **Ghi chú ưu đãi về giá cho AI**.
-5. **Thay đổi phí giao hàng** — tick để kèm ưu đãi ship. Mục **Ưu đãi phí giao hàng** có mẫu nhanh (**Freeship toàn bộ**, **Freeship từ 2 sản phẩm**, **Đồng giá ship 20.000đ**) và các lựa chọn: **Không đổi**, **Miễn phí giao hàng**, **Phí cố định**, **Miễn phí từ N sản phẩm**, **Miễn phí từ giá trị đơn**.
+4. **Thay đổi giá bằng chữ** — tick để kèm ưu đãi giá trong tin này (ví dụ giảm giá để níu khách). Sản phẩm dùng **Bảng giá mới** thì nhập **Ưu đãi bảng giá** dạng bảng: dòng cùng số lượng với **Bảng giá & combo** sẽ thay giá gốc, dòng mới được thêm vào. Có thêm ô **Ghi chú ưu đãi về giá cho AI**.
+5. **Phí giao hàng** — chọn nếu muốn kèm ưu đãi ship. Mục **Ưu đãi phí giao hàng** có mẫu nhanh (**Freeship toàn bộ**, **Freeship từ 2 sản phẩm**, **Đồng giá ship 20.000đ**) và các lựa chọn: **Không đổi**, **Miễn phí giao hàng**, **Phí cố định**, **Miễn phí từ N sản phẩm**, **Miễn phí từ giá trị đơn**.
 
 Bên dưới còn **Cách thức gửi tin nhắn** và **Hình ảnh/Video đính kèm** như câu chào. Bấm **Tạo** để lưu.
 

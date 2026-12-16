@@ -10,6 +10,10 @@ title: Trả lời nhanh
 
 Mẫu trả lời nhanh lưu **theo từng trang**.
 
+Xem nhanh cách làm trong 1 phút:
+
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/P13YNmvDJPQ" title="Cách tạo trả lời nhanh trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+
 ## Mở trang Trả lời nhanh
 
 ![Mục Cài đặt trên thanh trên cùng](./img/tra-loi-nhanh-0-vao-cai-dat.jpg)

@@ -14,6 +14,10 @@ Chỉ **chủ tài khoản** mới kết nối, đổi tên hay xoá được t�
 được tài khoản hãng của chủ khi gửi đơn.
 :::
 
+Xem nhanh cách làm trong 1 phút:
+
+<iframe style={{width: '100%', maxWidth: 700, height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/ysMpEMkr2W8" title="Cách kết nối đơn vị vận chuyển trên Diro" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+
 ## Mở trang Đối tác vận chuyển
 
 Vào **Thiết lập → Vận chuyển → Đối tác vận chuyển**. Trang có hai phần:

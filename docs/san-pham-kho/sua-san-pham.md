@@ -31,7 +31,8 @@ Phần **Giá & combo** và **Phí giao hàng** dùng y như lúc tạo, xem
 
 ![Biến thể, hết hàng, mặc định](./img/chi-tiet-3-bien-the-het-hang.jpg)
 
-1. **Danh sách biến thể** — bấm bút chì để thêm/sửa size, màu (xem
+1. **Danh sách biến thể** — tick **Biến thể** ở dòng **Sản phẩm này có**, rồi bấm **Thêm biến thể** / **Sửa biến thể** để
+   thêm, sửa size, màu (xem
    [Loại sản phẩm (size, màu…)](./bien-the.md)). Biểu tượng ảnh ở cuối mỗi dòng để thêm ảnh
    riêng cho loại đó.
 2. **Hết hàng**:

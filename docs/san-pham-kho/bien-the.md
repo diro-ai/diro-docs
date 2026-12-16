@@ -20,6 +20,9 @@ mặc định cho mọi loại.
 
 1. Ở mục **Loại sản phẩm (size, màu, dung tích…)**, bấm **biểu tượng bút chì**.
 
+Với sản phẩm **đã tạo**: mở sản phẩm, tick **Biến thể** ở dòng **Sản phẩm này có**, kéo xuống mục
+**Biến thể** rồi bấm **Thêm biến thể** (đã có loại thì nút là **Sửa biến thể**).
+
 ## Bước 2: Nhập thuộc tính và giá trị
 
 ![Thêm thuộc tính](./img/bien-the-2-thuoc-tinh.jpg)
@@ -58,7 +61,7 @@ Khi đã có loại sản phẩm:
 
 - Ô **Giá bán 1 sản phẩm** bị khoá và lấy theo giá các loại. Nếu các loại khác giá, nhãn hiện
   khoảng giá, vd "(259.000 đ - 299.000 đ)".
-- Muốn sửa, bấm lại bút chì, đổi rồi bấm **OK**.
+- Muốn sửa, bấm lại bút chì (hoặc **Sửa biến thể** ở sản phẩm đã tạo), đổi rồi bấm **OK**.
 
 Nhớ bấm **Tạo sản phẩm** (hoặc **Lưu** khi đang sửa) để lưu.
 
