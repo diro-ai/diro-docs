@@ -15,7 +15,9 @@ Kho được dùng ở:
 
 Danh sách kho dùng chung cho mọi trang trong tài khoản của bạn.
 
-Mở trang: **Thiết lập** (biểu tượng bánh răng ở thanh bên trái) → **Kho hàng**.
+Mở trang: **Thiết lập** (biểu tượng bánh răng ở thanh bên trái) → **Cấu hình kho hàng**.
+
+<Video id="6YJrd45ZgjE" title="Cách khai báo kho hàng trên Diro" time="0:53" />
 
 ## Danh sách kho
 
