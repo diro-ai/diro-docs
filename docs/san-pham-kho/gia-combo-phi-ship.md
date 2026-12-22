@@ -9,14 +9,19 @@ Phần này quyết định AI **báo giá** và **lên đơn** ra sao: giá l�
 phí ship, và những điều bạn muốn dặn thêm AI. Bên dưới mỗi khối luôn có ô **AI sẽ đọc:** cho
 bạn thấy đúng câu chữ AI nhận được.
 
-## Giá bán và nút Nâng cao
+Muốn có bảng giá mua nhiều, ở đầu trang sản phẩm tick ô **Giá mua nhiều / combo** (dòng
+*Sản phẩm này có:*), rồi sang tab **Giá & combo** bấm **+ Thêm gói bán**.
+
+<Video id="HKpfvxou5JQ" title="Cách đặt giá mua nhiều, combo và phí ship trên Diro" time="0:57" />
+
+## Giá bán và Tuỳ chọn nâng cao
 
 ![Giá bán](./img/gia-1-gia-ban.jpg)
 
 1. **Giá bán 1 sản phẩm** — giá lẻ. Khi bạn đặt đơn vị (vd "áo"), nhãn đổi thành
    "Giá bán 1 áo". Nếu sản phẩm có size/màu, ô này bị khoá và lấy theo giá từng loại
    (xem [Loại sản phẩm (size, màu…)](./bien-the.md)).
-2. **Nâng cao** — mở phần đơn vị tính, quà tặng, bảng giá mua nhiều/combo, giá thấp nhất.
+2. **Tuỳ chọn nâng cao** — mở phần đơn vị tính, quà tặng, bảng giá mua nhiều/combo, giá thấp nhất.
    Khi đóng, dòng bên trái tóm tắt, vd *"3 gói combo · tính theo: sản phẩm"*.
 
 ## Đơn vị, quà tặng và mẫu combo
