@@ -9,6 +9,8 @@ Khi một sản phẩm có nhiều size, màu, dung tích…, bạn tạo **lo�
 Mỗi loại có giá, giá thấp nhất, mã riêng và có thể đánh dấu hết hàng riêng. AI sẽ hỏi khách
 chọn loại nào và lên đơn đúng loại đó, vd "Áo sơ mi linen Size M, Màu sắc Be".
 
+<Video id="OASYeHyAQJg" title="Cách thêm size, màu cho sản phẩm trên Diro" time="0:54" />
+
 :::note
 Nhập **Giá bán 1 sản phẩm** trước, rồi mới thêm loại sản phẩm. Giá đó được dùng làm giá
 mặc định cho mọi loại.

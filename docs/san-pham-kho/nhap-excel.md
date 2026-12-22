@@ -8,6 +8,8 @@ title: Nhập sản phẩm từ Excel
 Có nhiều sản phẩm (trên 20) và đã có bảng giá trong Excel? Hãy để **Diro Agent** nhập giúp:
 mỗi lần tối đa **500 sản phẩm**, file .xlsx hoặc .csv, tối đa 10MB.
 
+<Video id="YY19g06yyF4" title="Cách nhập nhiều sản phẩm từ file Excel trên Diro" time="1:02" />
+
 ## Bước 1: Mở Diro Agent
 
 ![Mở Diro Agent](./img/nhap-excel-1-mo-diro-agent.jpg)
@@ -24,7 +26,8 @@ mỗi lần tối đa **500 sản phẩm**, file .xlsx hoặc .csv, tối đa 10
 ![Hướng dẫn nhập Excel](./img/nhap-excel-3-huong-dan.jpg)
 
 1. Bấm **Tải file mẫu** để lấy file `mau-danh-sach-san-pham.xlsx`. Điền thẳng vào sheet
-   **San pham**; sheet **Vi du** có ví dụ, sheet **Huong dan** giải thích từng cột.
+   **San pham**: các dòng chữ xám có sẵn trong sheet chỉ là ví dụ, Diro tự bỏ qua. Sheet **Huong dan**
+   giải thích từng cột.
 
 Dùng file có sẵn của bạn cũng được, không cần đúng tên cột — Agent tự nhận diện. Chỉ **Tên sản
 phẩm** và **Giá bán** là bắt buộc.
