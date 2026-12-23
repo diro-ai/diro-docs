@@ -11,6 +11,8 @@ chỉ hiện đúng nhóm hội thoại cần xử lý: khách đang chờ nhân
 
 ![Hàng nút lọc và ô tìm kiếm](./img/tim-kiem-va-loc-1-hang-loc.jpg)
 
+<Video id="mOXy9uaJe7c" title="Cách tìm kiếm và lọc hội thoại trên Diro" time="0:46" />
+
 ## Hàng nút lọc
 
 Mỗi nút là một công tắc: bấm để bật (nút có viền trắng), bấm lần nữa để tắt. Rê chuột vào nút để

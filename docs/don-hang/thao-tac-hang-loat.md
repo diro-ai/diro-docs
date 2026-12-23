@@ -7,6 +7,8 @@ title: Thao tác với nhiều đơn
 
 Khi có nhiều đơn cần xử lý giống nhau (in tem, gửi hàng, huỷ…), bạn tick chọn các đơn rồi dùng các nút trên thanh công cụ thay vì làm từng đơn.
 
+<Video id="itG5SoczZXE" title="Cách thao tác với nhiều đơn cùng lúc trên Diro" time="0:39" />
+
 ## Chọn đơn
 
 ![Các nút thao tác hàng loạt](./img/thao-tac-02-nut-hang-loat.jpg)

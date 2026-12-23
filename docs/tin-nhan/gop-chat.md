@@ -14,6 +14,8 @@ Nếu bạn có nhiều Fanpage, **Gộp chat** cho phép xem tin nhắn của n
 mục Shop, nhân viên & tài khoản liên kết.
 :::
 
+<Video id="shArzbGTiwY" title="Cách gộp chat nhiều trang trên Diro" time="0:36" />
+
 ## Tạo gộp chat
 
 1. Vào **Bảng điều khiển**, bấm nút **Gộp chat** (cạnh nút Thêm trang).

@@ -12,6 +12,8 @@ hiểu khách đang xem cả bộ và hỏi lại khách muốn món nào.
 Nhóm sản phẩm không phải món để bán: AI **không** chào bán hay lên đơn cho chính nhóm. Nhóm
 không có trọng lượng, loại sản phẩm hay ảnh.
 
+<Video id="A2h7_a8A4LA" title="Cách tạo nhóm sản phẩm trên Diro" time="0:45" />
+
 ## Tạo nhóm sản phẩm
 
 Ở trang **Sản phẩm**, bấm mũi tên cạnh nút **+** rồi chọn **Nhóm sản phẩm**

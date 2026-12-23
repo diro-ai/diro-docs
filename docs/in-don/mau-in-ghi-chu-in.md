@@ -9,6 +9,8 @@ Trang **Mẫu in** cho bạn xem trước con tem của từng hãng và đặt 
 dặn bưu tá được in lên mọi tem của trang. Ngoài ra, mỗi đơn còn có ô **Ghi chú in** riêng, và mỗi
 sản phẩm có thể có **tên ngắn khi in đơn**.
 
+<Video id="MeTuQgEyLs0" title="Cách đặt ghi chú mặc định khi in đơn trên Diro" time="0:43" />
+
 ## Mở trang Mẫu in
 
 Bấm biểu tượng **Thiết lập** (bánh răng) ở thanh bên trái. Trong khối **Cửa hàng**:
