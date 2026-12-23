@@ -12,6 +12,8 @@ của sản phẩm:
   mới cùng giá, cùng cách bán).
 - **Sao chép sang trang khác** — chép sang fanpage khác bạn đang quản lý.
 
+<Video id="Y_fpyCtOSXs" title="Cách sao chép sản phẩm trên Diro" time="0:46" />
+
 ## Nhân bản ngay trong trang
 
 ![Sao chép tại trang](./img/sao-chep-1-tai-trang.jpg)
