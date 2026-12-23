@@ -7,6 +7,8 @@ title: Xem và sửa đơn
 
 Bấm vào một dòng bất kỳ trong danh sách đơn để mở trang **Chi tiết đơn hàng**. Ở đây bạn sửa mọi thông tin của đơn, đổi trạng thái, tạm khoá đơn và xem lịch sử thay đổi.
 
+<Video id="jVgQbDMardg" title="Xem và sửa đơn" time="0:42" />
+
 ![Trang chi tiết đơn hàng](./img/chi-tiet-01-tong-quan.jpg)
 
 Các ô **Thông tin**, **Sản phẩm**, **Thanh toán** giống hệt form [tạo đơn](./tao-don.md): tên, số điện thoại, địa chỉ (có nút đũa phép tự tách địa chỉ), ghi chú nội bộ, ghi chú in, **Xuất hoá đơn**, danh sách sản phẩm, phí vận chuyển, giảm giá.

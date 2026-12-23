@@ -5,6 +5,8 @@ title: Khách cũ và chặn khách
 
 # Khách cũ và chặn khách
 
+<Video id="3I5KOGY9egQ" title="Khách cũ và chặn khách" time="0:42" />
+
 ## Khách cũ (KC)
 
 Nhãn **KC** trên dòng hội thoại giúp bạn nhận ra ngay khách đã từng mua:

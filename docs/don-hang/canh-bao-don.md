@@ -7,6 +7,8 @@ title: Cảnh báo đơn hàng
 
 Đơn để lâu không gửi, hoặc gửi rồi mà hãng chậm lấy, thì khách dễ đổi ý. Theo thống kê của Diro, tỉ lệ giao thành công giảm khoảng 3% cho mỗi 24 giờ chậm giao. **Cảnh báo đơn hàng** hiện một dòng nhắc ngay trên danh sách đơn khi có đơn để quá lâu.
 
+<Video id="wu4dqEC_Vis" title="Cảnh báo đơn hàng" time="0:41" />
+
 Mở bằng: **Thiết lập → Cửa hàng → Cảnh báo đơn hàng**.
 
 ![Thiết lập cảnh báo đơn hàng](./img/canh-bao-01.jpg)

@@ -9,6 +9,8 @@ Thẻ giúp bạn phân loại khách theo tình trạng: đang hỏi, đã ch�
 đơn… Thẻ hiện trên dòng hội thoại trong danh sách và dùng được để lọc (xem
 [Tìm kiếm và lọc hội thoại](./tim-kiem-va-loc.md)).
 
+<Video id="2-OAoTvNBPo" title="Thẻ hội thoại" time="0:37" />
+
 ![Thanh thẻ dưới khung chat](./img/the-hoi-thoai-1-thanh-the.jpg)
 
 Thanh thẻ nằm ngay trên ô soạn tin. Thẻ đang gắn có màu đậm và chữ in đậm. Bấm một thẻ để gắn,

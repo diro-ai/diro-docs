@@ -9,6 +9,8 @@ Nhãn sản phẩm là con tem dán lên **chính món hàng** (thành phần, h
 khác với tem vận đơn dán ngoài gói. Bạn tải sẵn nhãn cho từng biến thể một lần; mỗi khi in đơn,
 Diro in luôn đúng nhãn, đúng số lượng, ngay sau tem vận đơn của đơn đó.
 
+<Video id="Ve_eQhbdU_g" title="Nhãn sản phẩm" time="0:44" />
+
 ## Bước 1: Mở trang In sản phẩm
 
 Vào **Thiết lập** → khối **Cửa hàng** → **In sản phẩm**. Trang liệt kê mọi sản phẩm, mỗi thẻ ghi
