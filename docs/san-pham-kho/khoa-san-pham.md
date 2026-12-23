@@ -15,6 +15,8 @@ sang đơn vị vận chuyển** cho tới khi bạn mở khoá. Bạn có thể
 - **Khoá**: đơn đã có vẫn nằm đó nhưng bị chặn gửi đi. Dùng khi đã lỡ chốt đơn mà chưa có hàng giao.
 :::
 
+<Video id="qPX9GsABlp8" title="Cách khoá sản phẩm trên Diro" time="0:52" />
+
 ## Mở bảng Khoá sản phẩm
 
 Nút này nằm ở trang **Đơn hàng**, không phải trang Sản phẩm.
